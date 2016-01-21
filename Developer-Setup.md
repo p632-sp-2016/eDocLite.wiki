@@ -6,3 +6,5 @@ This page describes the applications which need to be installed on a developer's
   * Once nvm is installed, run `nvm install latest` to install the latest version of Node
   * Enable the version of Node you wish to use with `nvm use <version>`
   * Run `node --version` and it should output the version you selected
+* [Slack](https://slack.com/downloads)
+  * This will be the primary communication mechanism used by the development team
