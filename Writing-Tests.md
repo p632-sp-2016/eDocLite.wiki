@@ -1,4 +1,5 @@
-# **Writing Tests for React Components:**
+## # **Writing Tests for React Components:**
+
 React comes with a suite of built-in TestUtils.
 
 We can use it by doing something like `require('react-addons-test-utils')`. This is our entry point to testing user interactions and checking the output.
