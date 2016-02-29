@@ -1,4 +1,4 @@
-## # **Writing Tests for React Components:**
+### ## # **Writing Tests for React Components:**
 
 React comes with a suite of built-in TestUtils.
 
@@ -25,12 +25,11 @@ We can then use `getDOMNode()` to access the raw DOM element and test its values
 Put together, the full test would look like this:
 
 `it('renders without problems', function () {`
-        `var form = TestUtils.renderIntoDocument(<Form />);`
 
+        `var form = TestUtils.renderIntoDocument(<Form />);`
         `var input = TestUtils.findRenderedDOMComponentWithTag(`
             `form, 'input'`
         `);`
-
         `var p = TestUtils.findRenderedDOMComponentWithTag(`
             `form, 'h3'`
         `);`
@@ -47,3 +46,5 @@ For a click event, we’d write something like this:
 `TestUtils.Simulate.click(node);`
 
 This simulates a click and triggers any potential listeners, which should be component methods that change either the output, the state, or both. Those listeners can call a function on a parent component if necessary.
+
+### ## # **Writing Tests for Redux Components:**
