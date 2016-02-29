@@ -1,4 +1,4 @@
-### ## # **Writing Tests for React Components:**
+### Writing Tests for React Components:
 
 React comes with a suite of built-in TestUtils.
 
@@ -47,4 +47,4 @@ For a click event, we’d write something like this:
 
 This simulates a click and triggers any potential listeners, which should be component methods that change either the output, the state, or both. Those listeners can call a function on a parent component if necessary.
 
-### ## # **Writing Tests for Redux Components:**
+### Writing Tests for Redux Components:
